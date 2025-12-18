@@ -1,0 +1,37 @@
+[
+    {
+        "name": "Анна Иванова",
+        "login": "anna2024",
+        "password": "qwerty123",
+        "email": "anna@mail.ru",
+        "role": "user"
+    },
+    {
+        "name": "Петр Сидоров",
+        "login": "peter_s",
+        "password": "p@ssw0rd",
+        "email": "peter@yandex.ru",
+        "role": "user"
+    },
+    {
+        "name": "Мария Козлова",
+        "login": "mariya_k",
+        "password": "12345678",
+        "email": "maria@gmail.com",
+        "role": "user"
+    },
+    {
+        "name": "Иван Петров",
+        "login": "ivan_admin",
+        "password": "admin123",
+        "email": "ivan@mail.ru",
+        "role": "admin"
+    },
+    {
+        "name": "Елена Смирнова",
+        "login": "elena_s",
+        "password": "elenapass",
+        "email": "elena@mail.ru",
+        "role": "user"
+    }
+]
